@@ -1,4 +1,4 @@
-![Zero’s HQ — a violet and gold mask over a chessboard](assets/zero.svg)
+![Zero’s HQ — a violet and gold mask over a chessboard](assets/zero-en.svg)
 
 > *The king moved one square. Only then did they realize it was the pawn’s turn.*
 
