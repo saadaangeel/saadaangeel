@@ -1,26 +1,26 @@
-![Quartel de Zero — máscara violeta e dourada sobre um tabuleiro de xadrez](assets/zero.svg)
+![Zero’s HQ — a violet and gold mask over a chessboard](assets/zero.svg)
 
-> *O rei avançou uma casa. Só depois perceberam que era a vez do peão.*
+> *The king moved one square. Only then did they realize it was the pawn’s turn.*
 
-Bem-vindo ao meu perfil. Tenho **3 anos de experiência em desenvolvimento full stack**. Meus repositórios são o registro da partida. Se algum projeto chamar sua atenção, abra o histórico de commits para ver como a ideia chegou à posição atual.
+Welcome to my profile. I have **3 years of experience in full-stack development**. My repositories are a record of the game. If a project catches your eye, follow its commit history to see how each move shaped it.
 
-## ♞ Arsenal full stack
+## ♞ Full-Stack Arsenal
 
-| Área | Tecnologias |
+| Area | Technologies |
 | --- | --- |
-| Interfaces web | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue.js, Nuxt, Angular, Svelte, Tailwind CSS, Sass |
+| Web interfaces | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue.js, Nuxt, Angular, Svelte, Tailwind CSS, Sass |
 | Back-end | Node.js, Express, NestJS, Python, Django, FastAPI, Java, Spring Boot, C#, ASP.NET Core, PHP, Laravel, Ruby on Rails, Go |
-| APIs e mensageria | REST, GraphQL, gRPC, WebSocket, OpenAPI, RabbitMQ, Apache Kafka |
-| Dados e persistência | SQL, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Prisma, SQLAlchemy, Hibernate |
-| Autenticação e autorização | OAuth 2.0, OpenID Connect, JWT, sessões e cookies |
-| Testes | Jest, Vitest, Testing Library, Playwright, Cypress, pytest, JUnit |
-| Versionamento e build | Git, GitHub, npm, pnpm, Vite, webpack |
-| Infraestrutura e entrega | Linux, Nginx, Docker, Kubernetes, Terraform, GitHub Actions, AWS, Azure, Google Cloud, Vercel |
-| Observabilidade | OpenTelemetry, Prometheus, Grafana, Sentry |
+| APIs and messaging | REST, GraphQL, gRPC, WebSocket, OpenAPI, RabbitMQ, Apache Kafka |
+| Data and persistence | SQL, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Prisma, SQLAlchemy, Hibernate |
+| Authentication and authorization | OAuth 2.0, OpenID Connect, JWT, sessions and cookies |
+| Testing | Jest, Vitest, Testing Library, Playwright, Cypress, pytest, JUnit |
+| Version control and build tools | Git, GitHub, npm, pnpm, Vite, webpack |
+| Infrastructure and delivery | Linux, Nginx, Docker, Kubernetes, Terraform, GitHub Actions, AWS, Azure, Google Cloud, Vercel |
+| Observability | OpenTelemetry, Prometheus, Grafana, Sentry |
 
 <details>
-<summary>♟ Abrir mensagem cifrada de Zero</summary>
+<summary>♟ Open Zero’s coded message</summary>
 
-**E2 → E4.** O peão ocupa o centro e abre caminho para o bispo e a dama. Às vezes, duas casas bastam para colocar metade de um plano em movimento.
+**E2 → E4.** The pawn takes the center and opens a path for the bishop and queen. Sometimes two squares are enough to set half a plan in motion.
 
 </details>
