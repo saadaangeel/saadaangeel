@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" role="img" aria-label="Quartel de Zero. Uma máscara violeta sobre um tabuleiro dourado.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" role="img" aria-label="Zero’s HQ. A violet mask over a golden chessboard.">
 <defs>
 <linearGradient id="night"><stop stop-color="#100e19"/><stop offset="1" stop-color="#34174c"/></linearGradient>
 <linearGradient id="helm" x2="1" y2="1"><stop stop-color="#bb84ec"/><stop offset=".48" stop-color="#643895"/><stop offset="1" stop-color="#21162e"/></linearGradient>
@@ -6,6 +6,6 @@
 </defs>
 <rect width="960" height="256" rx="8" fill="url(#night)"/>
 <path d="M510 256 960 45v211z" fill="url(#board)"/>
-<g fill="#ddbf87"><text x="55" y="68" font-family="monospace" font-size="16" letter-spacing="5">CAVALEIROS NEGROS</text><path d="M56 186h287v1H56z"/></g>
-<text x="50" y="152" fill="#fff3e2" font-family="Georgia,serif" font-size="73">Quartel de Zero</text>
+<g fill="#ddbf87"><text x="55" y="68" font-family="monospace" font-size="16" letter-spacing="5">BLACK KNIGHTS</text><path d="M56 186h287v1H56z"/></g>
+<text x="50" y="152" fill="#fff3e2" font-family="Georgia,serif" font-size="73">Zero’s HQ</text>
 <g transform="translate(783 119)"><path d="m-86-76 49 34L0-70l37 28 49-34-26 106L0 97l-60-67z" fill="url(#helm)" stroke="#d1ae72" stroke-width="2"/><path d="m-65-39 48 24L0 8l17-23 48-24-24 55L0 59l-41-43z" fill="#110f1d"/><path d="m-46-16 34 18-6 6z" fill="#ff446e"/><path d="m46-16-34 18 6 6z" fill="#a56acc"/></g></svg>
